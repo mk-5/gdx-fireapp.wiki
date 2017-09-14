@@ -4,7 +4,7 @@ Multi-OS engine 1.3.6+
 
 #### 1. Add firebase configuration file in to your project
 
-- Open xcode project (you can find it inside ios-moe module or open it by right click on `ios-moe` module and *Open Xcode Project*) and drag `GoogleService-Info.plist` file (you can download it from firebase console) to project root folder. Path should be as follows: `ios-moe/xcode/ios-moe/GoogleService-Info.plist`
+- Open xcode project (you can find it inside ios-moe module or you can open it by right click on `ios-moe` module and choosing *Open Xcode Project*) and drag `GoogleService-Info.plist` file (you can download it from firebase console) to project root folder. Path should be as follows: `ios-moe/xcode/ios-moe/GoogleService-Info.plist`
 
 #### 2. Install framework (Pods)
 
