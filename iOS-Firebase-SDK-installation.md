@@ -67,7 +67,7 @@ $ pod install
 
 #### 3. Change project launch configuration
 
-- Add workspace and mainScheme to moe/xcode settings:  `{IOS_MODULE_PATH}/build.gradle`
+- Add workspace and mainScheme to moe/xcode settings:  `ios-moe/build.gradle`
 
 ```
 // Setup Multi-OS Engine
