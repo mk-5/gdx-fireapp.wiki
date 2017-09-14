@@ -1,6 +1,6 @@
 iOS platform is more challenging than Android, please read all **4 steps** of following guide. 
 
-Multi-OS engine 1.3.6
+Multi-OS engine 1.3.6+
 
 #### 1. Add firebase configuration file in to your project
 
