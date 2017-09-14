@@ -22,6 +22,6 @@ In short:
   apply plugin: 'com.google.gms.google-services'
   ```
 
-- Add `google-services.json` (it is a firebase android configuration file, you can download it from firebase console) at `{ANDROID_MODULE_PATH}/google-services.json`
+- Add `google-services.json` (it is a firebase android configuration file, you can download it from firebase console) at `android/google-services.json`
 
 - That's it ! ;)
