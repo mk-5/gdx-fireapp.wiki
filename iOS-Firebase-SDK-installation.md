@@ -84,7 +84,7 @@ moe {
 
 #### 4. Generate java bindings
 
-- Put [firebase.nbc](../gdx-fireapp-ios-moe/firebase.nbc) file into your ios-moe module files, **double click on it** -> **Click at gear icon** -> **Generate bindings**
+- Put [firebase.nbc](https://raw.githubusercontent.com/mk-5/gdx-fireapp/master/gdx-fireapp-ios-moe/firebase.nbc) file into your ios-moe module files, **double click on it** -> **Click at gear icon** -> **Generate bindings**
 
 
 #### 5. All done!
