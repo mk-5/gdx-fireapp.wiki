@@ -47,7 +47,7 @@ end
 $ pod install
 ```
 
-- Add `Pods.xconfig` to `custom.xconfig`.Open `ios-moe/build.gradle` and look for *copyNatives* task:
+- Add `Pods.xconfig` to `custom.xconfig`. Open `ios-moe/build.gradle` and look for *copyNatives* task:
 
   Replace this:
 
