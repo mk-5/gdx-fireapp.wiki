@@ -86,5 +86,11 @@ moe {
 
 - Put [firebase.nbc](https://raw.githubusercontent.com/mk-5/gdx-fireapp/master/gdx-fireapp-ios-moe/firebase.nbc) file into your ios-moe module (`ios-moe/firebase.nbc`). **Double click on it** -> **Click at gear icon** -> **Generate bindings**
 
+\* If you can't generate bindings and you see error like this:
+```
+fatal error: 'FirebaseAnalytics/FirebaseAnalytics.h' file not found
+```
+Please check if `Framework path` property inside `firebase.nbc` is pointing to existing path. 
+(sometimes may be `framework_name/Frameworks/xxx.framework` instead of `framework_name/Frameworks/frameworks/xxx.framework`) 
 
 #### 5. All done!
