@@ -2,20 +2,22 @@ iOS platform is more challenging than Android, please read all **4 steps** of fo
 
 Multi-OS engine 1.3.6+
 
-#### 1. Add firebase configuration file in to your project
+### 1. Add firebase configuration file in to your project
 
-- Open xcode project (you can find it inside ios-moe module or you can open it by right click on `ios-moe` module and choosing *Open Xcode Project*) and drag `GoogleService-Info.plist` file (you can download it from firebase console) to project root folder. Path should be as follows: `ios-moe/xcode/ios-moe/GoogleService-Info.plist`
+Open xcode project (you can find it inside ios-moe module or you can open it by right click on `ios-moe` module and choosing *Open Xcode Project*) and drag `GoogleService-Info.plist` file (you can download it from firebase console) to project root folder. Path should be as follows: `ios-moe/xcode/ios-moe/GoogleService-Info.plist`
 
-#### 2. Install framework (Pods)
+![xcode firebase config](http://mk5.pl/ios/xcode_settings_guide.gif)
 
-- Init pods
+### 2. Install framework (Pods)
+
+**2.1 Init pods**
 
 ```shell
 $ cd ios-moe/xcode
 $ pod init
 ```
 
-- Edit `ios-moe/xcode/Podfile`:
+**2.2 Edit `ios-moe/xcode/Podfile`**
 
 ```
 target 'ios-moe' do
@@ -41,33 +43,33 @@ post_install do |installer|
 end
 ```
 
-- Install the pods:
+**2.3 Install the pods**
 
 ```shell
 $ pod install
 ```
 
-- Add `Pods.xconfig` to `custom.xconfig`. Open `ios-moe/build.gradle` and look for *copyNatives* task:
+**2.4 Add `Pods.xconfig` to `custom.xconfig`. Open `ios-moe/build.gradle` and look for *copyNatives* task**
 
-  Replace this:
+Replace this:
 
-  ```
-  def outFlags = file("xcode/ios-moe/custom.xcconfig");
-  outFlags.write LD_FLAGS
-  ```
+```
+def outFlags = file("xcode/ios-moe/custom.xcconfig");
+outFlags.write LD_FLAGS
+```
 
-  With this:
+With this:
 
-  ```
-  def outFlags = file("xcode/ios-moe/custom.xcconfig");
-  def FIREBASE_PODS = "#include \"Pods/Target Support Files/Pods-ios-moe/Pods-ios-moe.release.xcconfig\"\n"
-  outFlags.write FIREBASE_PODS + LD_FLAGS
-  ```
+```
+def outFlags = file("xcode/ios-moe/custom.xcconfig");
+def FIREBASE_PODS = "#include \"Pods/Target Support Files/Pods-ios-moe/Pods-ios-moe.release.xcconfig\"\n"
+outFlags.write FIREBASE_PODS + LD_FLAGS
+```
 
 
-#### 3. Change project launch configuration
+### 3. Change project launch configuration
 
-- Add workspace and mainScheme to moe/xcode settings:  `ios-moe/build.gradle`
+Add workspace and mainScheme to moe/xcode settings:  `ios-moe/build.gradle`
 
 ```
 // Setup Multi-OS Engine
@@ -82,9 +84,11 @@ moe {
 }
 ```
 
-#### 4. Generate java bindings
+### 4. Generate java bindings
 
-- Put [firebase.nbc](https://raw.githubusercontent.com/mk-5/gdx-fireapp/master/gdx-fireapp-ios-moe/firebase.nbc) file into your ios-moe module (`ios-moe/firebase.nbc`). **Double click on it** -> **Click at gear icon** -> **Generate bindings**
+Put [firebase.nbc](https://raw.githubusercontent.com/mk-5/gdx-fireapp/master/gdx-fireapp-ios-moe/firebase.nbc) file into your ios-moe module (`ios-moe/firebase.nbc`). **Double click on it** -> **Click at gear icon** -> **Generate bindings**
+
+![firebase bindings generate](http://mk5.pl/ios/firebase_nbc_guide.gif)
 
 \* If you can't generate bindings and you see error like this:
 ```
@@ -93,4 +97,4 @@ fatal error: 'FirebaseAnalytics/FirebaseAnalytics.h' file not found
 Please check if `Framework path` property inside `firebase.nbc` is pointing to existing path. 
 (sometimes may be `framework_name/Frameworks/xxx.framework` instead of `framework_name/Frameworks/frameworks/xxx.framework`) 
 
-#### 5. All done!
+### 5. [Update proguard files](https://github.com/mk-5/gdx-fireapp/wiki/Proguard-required-rules) and all is done!
