@@ -9,3 +9,5 @@ allprojects {
     }
 }
 ```
+
+![](http://mk5.pl/gdxfireapp/coding_620_borders_256c.gif)]
