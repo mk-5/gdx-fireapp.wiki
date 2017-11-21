@@ -1,1 +1,1 @@
-Welcome to the gdx-fireapp wiki!
+Welcome to the [libgdx firebase api wiki](https://github.com/mk-5/gdx-fireapp/wiki/GDX-Fireapp---LibGDX-Firebase-Api)
