@@ -10,6 +10,11 @@ Others modules like Firebase Analytics is only for mobile purpose so when you ca
 
 ## Configuration
 
+Gradle dependencies:
+```
+compile "pl.mk5.gdx-fireapp:gdx-fireapp-html:1.1.1"
+```
+
 First of all you need to put firebase web config inside your app. To do that please create following .html  file inside your assets directory: `android/assets/firebase-config.html` and copy&paste configuration from firebase console. It should looks like this:
 
 ```html
