@@ -12,7 +12,7 @@ Others modules like Firebase Analytics is only for mobile purpose so when you ca
 
 Gradle dependencies:
 ```
-compile "pl.mk5.gdx-fireapp:gdx-fireapp-html:1.1.1"
+compile "pl.mk5.gdx-fireapp:gdx-fireapp-html:1.2.0"
 ```
 
 First of all you need to put firebase web config inside your app. To do that please create following .html  file inside your assets directory: `android/assets/firebase-config.html` and copy&paste configuration from firebase console. It should looks like this:
@@ -61,17 +61,14 @@ Can't find type xxx for name "mk.gdx.firebase.xxx"
 
 ## Database
 
-Because of missing `ParametrizedType` on  gwt there are two additional rules when you dealing with callbacks and you need to retrive some data with nested generic type. (ex. `Callback<ArrayList<User>>` or `Callback<HashMap<String,User>>`)
-
-1. Every callback must be separated class and should be added to reflection inside yours .gwt.xml configuration file.
-2. The callback method must have `mk.gdx.firebase.annotations.NestedGenericType` annotation with nested class literal as argument.
+Because of reflection every callback should be separated class and should be added to reflection cache inside yours .gwt.xml configuration file.
 
 
 Here is example of valid declaration:
 ```java
-public class MyCallback implements DataCallback<ArrayList<User>>{
-    @NestedGenericType(User.class)
-    @Override public void onData(ArrayList<User> data)
+public class MyCallback implements DataCallback<List<User>>{
+    @MapConversion(User.class)
+    @Override public void onData(List<User> data)
     {
         // do some stuff
     }
@@ -84,11 +81,6 @@ And inside yours .gwt.xml file:
 <extend-configuration-property name="gdx.reflect.include" value="com.somepacakge.MyCallback" />
 <extend-configuration-property name="gdx.reflect.include" value="com.somepacakge.User" />
 ```
-
-!!! - Remember to use not-abstract types as callback return type. This type is used for creating instance of returned object. So instead of `DataCallback<List<User>>` should be `DataCallback<ArrayList<User>>` .
-
-Generally you should use List and Map for retrieving collection of data.
-
 
 
 ## Storage
