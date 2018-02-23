@@ -85,7 +85,7 @@ public class MyCallback implements DataCallback<List<User>>{
 
 ## Storage
 
-First of all check if your Firebase storage allows downloading resources from not-browser origin. To allow that you need to add `cors.json` configuration to your bucket. You can read more here: https://firebase.google.com/docs/storage/web/download-files#cors_configuration .
+First of all check if your Firebase storage allows downloading resources from not-browser origin. To allow it you need to add `cors.json` configuration to your bucket. You can read more here: https://firebase.google.com/docs/storage/web/download-files#cors_configuration .
 
 In short: 
 
