@@ -43,7 +43,7 @@ You need to add GdxDefinition.gwt.xml file also:
 
 ## Reflection
 
-GWT can make many problems with reflection. When you can't run your application in superDev mode becouse of reflection - try to use newset libgdx version for ex. `1.9.7-SNAPSHOT`, if that does not help try to compile your app by:
+GWT can make many problems with reflection. When you can't run your application in superDev mode because of reflection - try to use latest libgdx version for ex. `1.9.7-SNAPSHOT`, if that does not help try to compile your app by:
 
 ```shell
 ./gradlew html:dist
