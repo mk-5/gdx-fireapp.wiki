@@ -75,7 +75,7 @@ public class MyCallback implements DataCallback<List<User>>{
     // ...
 }
 ```
-And inside yours .gwt.xml file:
+.gwt.xml file:
 
 ```xml
 <extend-configuration-property name="gdx.reflect.include" value="com.somepacakge.MyCallback" />
