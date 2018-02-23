@@ -120,7 +120,7 @@ Because GWT has some limitation in Pixmap api it is not possible to create image
 ImageHelper.createTextureFromBytes(byte[] bytes)
 ```
 
-you should use this method:
+You should use method with callback instead:
 
 ```java
 GdxFIRStorage.instance().downloadImage(String path, final DownloadCallback<TextureRegion> callback)
