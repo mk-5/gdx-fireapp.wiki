@@ -49,7 +49,7 @@ GWT can make many problems with reflection. When you can't run your application 
 ./gradlew html:dist
 ```
 
-`html:dist` is also only way to look at IReflectionCache erros in LibGDX. (as far as i know). Reflection erros you can possibile see looks like this:
+`html:dist` is also only way to look at IReflectionCache erros in LibGDX. (as far as i know). Reflection errors looks like this:
 
 ```
 Can't find type xxx for name "mk.gdx.firebase.xxx"
