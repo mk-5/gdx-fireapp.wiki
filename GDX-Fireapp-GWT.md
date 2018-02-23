@@ -33,7 +33,7 @@ First of all you need to put firebase web config inside your app. To do that ple
 </script>
 ```
 
-To use GdxFireapp inside your project please add following gwt configuration to yours GdxDefinition.gwt.xml file:
+You need to add GdxDefinition.gwt.xml file also:
 
 ```
  <inherits name='gdxfireapp_gwt'/>
