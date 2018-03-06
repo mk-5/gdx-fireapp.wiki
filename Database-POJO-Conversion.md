@@ -10,7 +10,7 @@ Firebase database keeps data structured as JSON, so values are covered by follow
 
 so every POJO in fact are stored in database structure as Map.
 
-When you want to retrieve POJO from database, API can do convertion from Map to POJO for you. To do that you need to specify what type do you expect by **@MapConversion** annotation. Please take a look to the following example:
+When you want to retrieve POJO from database the API can do convertion from Map to POJO for you. To do that you need to specify what type do you expect by **@MapConversion** annotation. Please take a look to the following example:
 
 ````java
 GdxFIRDatabase.instance().inReference("users")
