@@ -48,7 +48,7 @@ GdxFIRDatabase.instance().setMapConverter(new FirebaseMapConverter() {
     return null;
   }
 
-  // Should be inversion of convert
+  // Should be inversion of convert, for now needed only by GWT platform.
   @Override
   public Map<String, Object> unConvert(Object object)
   {
