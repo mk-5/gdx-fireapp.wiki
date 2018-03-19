@@ -1,4 +1,4 @@
-iOS platform is more challenging than Android, please read all **4 steps** of following guide. 
+iOS platform is more challenging than Android, please read all **5 steps** of following guide. 
 
 Multi-OS engine 1.3.6+
 
@@ -95,6 +95,6 @@ Put [firebase.nbc](https://raw.githubusercontent.com/mk-5/gdx-fireapp/master/gdx
 fatal error: 'FirebaseAnalytics/FirebaseAnalytics.h' file not found
 ```
 Please check if `Framework path` property inside `firebase.nbc` is pointing to existing path. 
-(sometimes may be `framework_name/Frameworks/xxx.framework` instead of `framework_name/Frameworks/frameworks/xxx.framework`) 
+(sometimes may be `framework_name/Frameworks/frameworks/xxx.framework` instead of `framework_name/Frameworks/xxx.framework`) 
 
 ### 5. [Update proguard files](https://github.com/mk-5/gdx-fireapp/wiki/Proguard-required-rules) and all is done!
