@@ -1,4 +1,4 @@
-Following rules must be added to `android/proguard-project.txt` and `ios-moe/proguard.append.cfg` files:
+Following rules should be added to `android/proguard-project.txt` and `ios-moe/proguard.append.cfg` files:
 
 ```
 -keep class mk.gdx.firebase.**{*;}
