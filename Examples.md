@@ -130,7 +130,7 @@ Read a list:
 
 ```java
 GdxFIRDatabase.instance().inReference("users")
-.filter(FilterType.LIMIT_LAST, 1)
+.filter(FilterType.LIMIT_FIRST, 5)
 .readValue(List.class, new DataCallback<List<User>>(){
   
   @MapConversion(User.class)
