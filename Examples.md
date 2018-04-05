@@ -148,7 +148,7 @@ GdxFIRDatabase.instance().inReference("users")
 });
 ```
 
-When you want to fetch POJO from database you should use **@MapConversion** annotation to tell the api what type do you expect instead of Map, you can read more about it [here](https://github.com/mk-5/gdx-fireapp/wiki/Database-POJO-Conversion).
+When you want to fetch POJO from database you should use **@MapConversion** annotation to tell the api what type do you expect instead of Map, you can read more about it here: [Database POJO Conversion wiki](https://github.com/mk-5/gdx-fireapp/wiki/Database-POJO-Conversion).
 
 
 
