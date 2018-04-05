@@ -42,8 +42,8 @@ This types are equivalents of firebase limiting/filtering methods. In contrast t
 
 #### Limitation
 
-- Filter method second argument should be one of the following types: **String**, **Double**, **Boolean** otherwise exception will be thrown.
-- You can use filtering API only when you try to fetch List otherwise exception will be thrown.
+- A filter method second argument should be one of the following types: **String**, **Double**, **Boolean** otherwise exception will be thrown.
+- You can use filtering API only when you try to fetch List otherwise the exception will be thrown.
 - Remember that you have to use only one order by clause for one query.
 
 
@@ -63,7 +63,7 @@ GdxFIRDatabase.instance().inReference("/items")
 
 
 
-Get docs which have key beetwen 2 and 3
+Get docs which have key between 2 and 3
 
 ````java
 GdxFIRDatabase.instance().inReference("/items")
