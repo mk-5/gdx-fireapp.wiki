@@ -20,7 +20,7 @@ You have following order-by modes to work with:
 
 
 
-This modes are equivalents of firebase order by methods. Second argument of **orderBy method** is optional so it can be null. It is useful only for **ORDER_BY_CHILD** mode for specifying the child name.
+These modes are equivalents of firebase order by methods. The second argument of the **orderBy method** is optional so it can be null. It is useful only for **ORDER_BY_CHILD** mode for specifying the child name.
 
 
 
@@ -36,7 +36,7 @@ You have following filter types to work with:
 
 
 
-This types are equivalents of firebase limiting/filtering methods. In contrast to the order-by you can combine multiple filters with one query. The types: **START_AT**, **END_AT** and **EQUAL_TO** are dependent of current order-by mode. You can read more about it in firebase sdk docs or take a look at following examples.
+These types are equivalents of firebase limiting/filtering methods. In contrast to the order-by, you can combine multiple filters with one query. The types: **START_AT**, **END_AT**, and **EQUAL_TO** are dependent on current order-by mode. You can read more about it in firebase sdk docs or take a look at following examples.
 
 
 
