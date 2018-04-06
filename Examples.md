@@ -157,5 +157,5 @@ When you want to fetch POJO from database you should use **@MapConversion** anno
 Any custom errors or logs you can report as follow:
 
 ```java
-GdxFIRCrash.log("i'm custom log.")
+GdxFIRCrash.instance().log("i'm custom log.")
 ```
