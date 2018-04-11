@@ -1,5 +1,3 @@
-# Database POJO Conversion
-
 Firebase database keeps data structured as JSON, so values are covered by following Java types:
 - String
 - Long
