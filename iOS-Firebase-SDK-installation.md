@@ -90,11 +90,6 @@ Put [firebase.nbc](https://raw.githubusercontent.com/mk-5/gdx-fireapp/master/gdx
 
 ![firebase bindings generate](http://mk5.pl/ios/firebase_nbc_guide.gif)
 
-\* If you can't generate bindings and you see error like this:
-```
-fatal error: 'FirebaseAnalytics/FirebaseAnalytics.h' file not found
-```
-Please check if `Framework path` property inside `firebase.nbc` is pointing to existing path. 
-(sometimes may be `framework_name/Frameworks/frameworks/xxx.framework` instead of `framework_name/Frameworks/xxx.framework`) 
+\* The current `firebase.nbc` file was created with Firebase SDK 5.x version 
 
 ### 5. [Update proguard files](https://github.com/mk-5/gdx-fireapp/wiki/Proguard-required-rules) and all is done!
