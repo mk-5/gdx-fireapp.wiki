@@ -10,12 +10,11 @@ In short:
   // dependencies 
   dependencies{
     // your other dependencies..
-    compile 'com.google.firebase:firebase-core:11.0.2'
-    compile 'com.google.firebase:firebase-storage:11.0.2'
-    compile 'com.google.firebase:firebase-auth:11.0.2'
-    compile 'com.google.firebase:firebase-crash:11.0.2'
-    compile 'com.google.firebase:firebase-database:11.0.2'
-    compile 'com.google.firebase:firebase-analytics:11.0.2'
+    compile 'com.google.firebase:firebase-core:16.0.0'
+    compile 'com.google.firebase:firebase-storage:16.0.1'
+    compile 'com.google.firebase:firebase-auth:16.0.1'
+    compile 'com.google.firebase:firebase-crash:16.0.1'
+    compile 'com.google.firebase:firebase-database:16.0.1'
   }
 
   // put following line at bottom of the file
