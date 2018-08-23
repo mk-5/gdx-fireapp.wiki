@@ -36,6 +36,39 @@ GdxFIRAuth.instance().signInAnonymously(new AuthCallback() {
 });
 ```
 
+Sign-in via token
+
+```java
+GdxFIRAuth.instance().signInWithToken("abcde", new AuthCallback() {
+  @Override
+  public void onSuccess(GdxFirebaseUser user)
+  {
+    // Deal with with current user.
+    String userDisplayName = user.getUserInfo().getDisplayName();
+  }
+ 
+  @Override
+  public void onFail(Exception e)
+  {
+    // handle failure
+  }
+});
+```
+
+Sign-in via Google
+
+```java
+GdxFIRAuth.instance().google().signIn(new AuthCallback() {
+  @Override
+  public void onSuccess(GdxFirebaseUser user) {
+    // Do something
+  }
+
+  @Override
+  public void onFail(Exception e) {
+  }
+});
+```
 
 
 ## Storage
