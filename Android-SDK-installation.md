@@ -15,6 +15,9 @@ In short:
     compile 'com.google.firebase:firebase-auth:16.0.1'
     compile 'com.google.firebase:firebase-crash:16.0.1'
     compile 'com.google.firebase:firebase-database:16.0.1'
+
+    // Add this if you want to use google authorization
+    compile 'com.google.android.gms:play-services-auth:16.0.0'
   }
 
   // put following line at bottom of the file
