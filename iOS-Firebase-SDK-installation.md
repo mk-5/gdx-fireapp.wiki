@@ -1,4 +1,4 @@
-iOS platform is more challenging than Android, please read all **5 steps** of following guide. 
+iOS platform is more challenging than Android, please read all **4 steps** of following guide. 
 
 Multi-OS engine 1.3.6+
 
@@ -17,23 +17,24 @@ $ cd ios-moe/xcode
 $ pod init
 ```
 
-**2.2 Edit `ios-moe/xcode/Podfile`**
+**2.2 Add pods `ios-moe/xcode/Podfile`**
 
 ```
 target 'ios-moe' do
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
-  use_frameworks!           # !! Modification here !!
+  use_frameworks!
 
   # Pods for ios-moe
-  pod 'Firebase/Core'      # !! and here !!
-  pod 'Firebase/Storage'
-  pod 'Firebase/Database'
-  pod 'Firebase/Crash'
-  pod 'Firebase/Auth'
-  pod 'Firebase/Messaging'
+  pod 'Firebase/Core', '5.2.0'
+  pod 'Firebase/Storage', '5.2.0'
+  pod 'Firebase/Database', '5.2.0'
+  pod 'Firebase/Crash', '5.2.0'
+  pod 'Firebase/Auth', '5.2.0'
+  pod 'Firebase/Messaging', '5.2.0'
+  pod 'GoogleSignIn', '4.1.2'
   
 end
-# !! and here !!
+# !! add this also !!
 post_install do |installer|
   installer.pods_project.targets.each do |target|
     target.build_configurations.each do |config|
@@ -84,12 +85,5 @@ moe {
 }
 ```
 
-### 4. Generate java bindings
 
-Put [firebase.nbc](https://raw.githubusercontent.com/mk-5/gdx-fireapp/master/gdx-fireapp-ios-moe/firebase.nbc) file into your ios-moe module (`ios-moe/firebase.nbc`). **Double click on it** -> **Click at gear icon** -> **Generate bindings**
-
-![firebase bindings generate](http://mk5.pl/ios/firebase_nbc_guide.gif)
-
-\* The current `firebase.nbc` file was created for Firebase SDK 5.x version 
-
-### 5. [Update proguard files](https://github.com/mk-5/gdx-fireapp/wiki/Proguard-required-rules) and all is done!
+### 4. [Update proguard files](https://github.com/mk-5/gdx-fireapp/wiki/Proguard-required-rules) and all is done!
