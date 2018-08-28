@@ -2,7 +2,7 @@ Complete guide is here: [https://firebase.google.com/docs/android/setup](https:/
 
 In short:
 
-- Add `classpath 'com.google.gms:google-services:3.1.0'` in root `build.gradle` file, inside buildscript dependencies.
+- Add `classpath 'com.google.gms:google-services:4.0.0'` in root `build.gradle` file, inside buildscript dependencies.
 
 - Modify `android/build.gradle` as follow:
 
