@@ -1,3 +1,5 @@
+***NOTE!*** *Firebase Crash Reporting will be unavailable after 9 September 2018. Crash reporting should be done by Crashlytics and Fabric. Read [this Crashlytics wiki page](https://github.com/mk-5/gdx-fireapp/wiki/Crashlytics) if you need it*
+
 iOS platform is more challenging than Android, please read all **4 steps** of following guide. 
 
 Multi-OS engine 1.3.6+
