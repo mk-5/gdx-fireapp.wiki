@@ -33,6 +33,13 @@ In short:
   // put following line at bottom of the file
   apply plugin: 'com.google.gms.google-services'
   ```
+  If you have a problem with google dependencies the google maven repository is probably missing. You should add it then.
+  ````groovy
+  repositories {
+     maven { url 'https://maven.google.com' }
+     // or google() depends of your gradle version.
+  }
+  ````
 
 - Add `google-services.json` (it is a firebase android configuration file, you can download it from firebase console) at `android/google-services.json`
 
