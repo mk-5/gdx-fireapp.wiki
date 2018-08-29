@@ -1,8 +1,19 @@
 Complete guide is here: [https://firebase.google.com/docs/android/setup](https://firebase.google.com/docs/android/setup)
 
+***NOTE!*** *Firebase Crash Reporting will be unavailable after 9 September 2018. Crash reporting should be done by Crashlytics and Fabric. Read this Crashlytics wiki page if you need it*
+
 In short:
 
-- Add `classpath 'com.google.gms:google-services:3.2.0'` in root `build.gradle` file, inside buildscript dependencies.
+- Add the google-services classpath to the `buildscript`: 
+
+  ````groovy
+  buildscript{
+    // ...
+    dependencies {
+       classpath 'com.google.gms:google-services:3.2.0'
+    }
+  }
+  ````
 
 - Modify `android/build.gradle` as follow:
 
@@ -13,10 +24,9 @@ In short:
     compile 'com.google.firebase:firebase-core:16.0.0'
     compile 'com.google.firebase:firebase-storage:16.0.1'
     compile 'com.google.firebase:firebase-auth:16.0.1'
-    compile 'com.google.firebase:firebase-crash:16.0.1'
     compile 'com.google.firebase:firebase-database:16.0.1'
 
-    // Add this if you want to use google authorization
+    // Add this if you need google authorization
     compile 'com.google.android.gms:play-services-auth:16.0.0'
   }
 
