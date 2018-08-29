@@ -1,6 +1,6 @@
 Complete guide is here: [https://firebase.google.com/docs/android/setup](https://firebase.google.com/docs/android/setup)
 
-***NOTE!*** *Firebase Crash Reporting will be unavailable after 9 September 2018. Crash reporting should be done by Crashlytics and Fabric. Read this Crashlytics wiki page if you need it*
+***NOTE!*** *Firebase Crash Reporting will be unavailable after 9 September 2018. Crash reporting should be done by Crashlytics and Fabric. Read [this Crashlytics wiki page](https://github.com/mk-5/gdx-fireapp/wiki/Crashlytics) if you need it*
 
 In short:
 
