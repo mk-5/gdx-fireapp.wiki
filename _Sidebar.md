@@ -1,6 +1,6 @@
 # Table of Contents
  * **Getting started**
-   * [[Android  guide]]
+   * [[Android guide]]
    * [[iOS Guide]]
    * [[GWT Guide]]
    * [[Crashlytics]]
