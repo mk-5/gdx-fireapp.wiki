@@ -1,7 +1,8 @@
 Google authorization has few additional steps to done. 
 
 ## Android
-1. Add google auth library to gradle dependencies `compile 'com.google.android.gms:play-services-auth:16.0.0'`
+1. Add google auth library to gradle dependencies  
+`compile 'com.google.android.gms:play-services-auth:16.0.0'`
 2. Do not forget to add your sha1 fingerprint to firebase console. `./gradlew signingReport` will show you your current fingerprints. More info [here](https://stackoverflow.com/a/44506538).
 
 ## iOS
