@@ -6,7 +6,8 @@ Google authorization has few additional steps to done.
 2. Add your sha1 fingerprint to firebase console. `./gradlew signingReport` will show you your current fingerprints. More info [here](https://stackoverflow.com/a/44506538).
 
 ## iOS
-1. Install the 'GoogleSignIn' pod
+1. Install the 'GoogleSignIn' pod:
+`pod 'GoogleSignIn'`
 2. Add custom URL schemes to your Xcode project. 
 - Open your project configuration: double-click the project name in the left tree view. Select your app from the TARGETS section, then select the Info tab, and expand the URL Types section.
 - Click the + button, and add a URL scheme for your reversed client ID. To find this value, open the GoogleService-Info.plist configuration file, and look for the REVERSED_CLIENT_ID key. Copy the value of that key, and paste it into the URL Schemes box on the configuration page. Leave the other fields blank. 
