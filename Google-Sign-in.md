@@ -17,7 +17,7 @@ The original tutorial for that is here: [https://firebase.google.com/docs/auth/i
 ## GWT
 The web platform is quite different so you can use some special configuration if you need it.
 ````
-// Use this if your app should always show up the google account list
+// Use this if your app should always show up the google accounts list
 GdxFIRAuthHtml.setGoogleAuthAlwaysPromptForAccount(true);
 
 // Use this if you prefer popup authorization - it is default behaviour
