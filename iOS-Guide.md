@@ -48,7 +48,7 @@ post_install do |installer|
 end
 ```
 
-**2.3 Install the pods**
+**2.3 Install**
 
 ```shell
 $ pod install
