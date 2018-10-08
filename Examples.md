@@ -43,8 +43,44 @@ GdxFIRAuth.instance().signInWithToken("abcde", new AuthCallback() {
   @Override
   public void onSuccess(GdxFirebaseUser user)
   {
-    // Deal with with current user.
+    // Deal with with current user.'
     String userDisplayName = user.getUserInfo().getDisplayName();
+  }
+ 
+  @Override
+  public void onFail(Exception e)
+  {
+    // handle failure
+  }
+});
+```
+
+Sign-in with email and password
+
+```java
+GdxFIRAuth.instance().signInWithEmailAndPassword("email", new char[] {'p','a','s','s','1','2','3'}, new AuthCallback() {
+  @Override
+  public void onSuccess(GdxFirebaseUser user)
+  {
+    
+  }
+ 
+  @Override
+  public void onFail(Exception e)
+  {
+    // handle failure
+  }
+});
+```
+
+Create user with email and password
+
+```java
+GdxFIRAuth.instance().createUserWithEmailAndPassword("email", new char[] {'p','a','s','s','1','2','3'}, new AuthCallback() {
+  @Override
+  public void onSuccess(GdxFirebaseUser user)
+  {
+    
   }
  
   @Override
