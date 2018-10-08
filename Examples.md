@@ -70,6 +70,27 @@ GdxFIRAuth.instance().google().signIn(new AuthCallback() {
 });
 ```
 
+## User menage
+
+````java
+GdxFirebaseUser user = GdxFIRAuth.instance().getCurrentUser();
+
+// Update the email
+user.updateEmail("new-email@com", null);
+
+// Send email verification
+user.sendEmailVerification(null);
+
+// Update the password
+user.updatePassword(new char[] {'n', 'e', 'w', 'p', 'a', 's', 's'}, null);
+
+// Delete 
+user.delete(null);
+
+// Sending password reset email
+GdxFIRAuth.instance().sendPasswordResetEmail("bob@com.pl", null);
+
+````
 
 ## Storage
 
