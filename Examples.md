@@ -22,15 +22,13 @@ Sign-in anonymously
 ```java
 GdxFIRAuth.instance().signInAnonymously(new AuthCallback() {
   @Override
-  public void onSuccess(GdxFirebaseUser user)
-  {
+  public void onSuccess(GdxFirebaseUser user) {
     // Deal with with current user.
     String userDisplayName = user.getUserInfo().getDisplayName();
   }
  
   @Override
-  public void onFail(Exception e)
-  {
+  public void onFail(Exception e) {
     // handle failure
   }
 });
@@ -41,15 +39,13 @@ Sign-in via token
 ```java
 GdxFIRAuth.instance().signInWithToken("abcde", new AuthCallback() {
   @Override
-  public void onSuccess(GdxFirebaseUser user)
-  {
+  public void onSuccess(GdxFirebaseUser user) {
     // Deal with with current user.'
     String userDisplayName = user.getUserInfo().getDisplayName();
   }
  
   @Override
-  public void onFail(Exception e)
-  {
+  public void onFail(Exception e) {
     // handle failure
   }
 });
@@ -60,14 +56,12 @@ Sign-in with email and password
 ```java
 GdxFIRAuth.instance().signInWithEmailAndPassword("email", new char[] {'p','a','s','s','1','2','3'}, new AuthCallback() {
   @Override
-  public void onSuccess(GdxFirebaseUser user)
-  {
+  public void onSuccess(GdxFirebaseUser user) {
     
   }
  
   @Override
-  public void onFail(Exception e)
-  {
+  public void onFail(Exception e) {
     // handle failure
   }
 });
@@ -78,14 +72,12 @@ Create user with email and password
 ```java
 GdxFIRAuth.instance().createUserWithEmailAndPassword("email", new char[] {'p','a','s','s','1','2','3'}, new AuthCallback() {
   @Override
-  public void onSuccess(GdxFirebaseUser user)
-  {
+  public void onSuccess(GdxFirebaseUser user) {
     
   }
  
   @Override
-  public void onFail(Exception e)
-  {
+  public void onFail(Exception e) {
     // handle failure
   }
 });
@@ -138,14 +130,12 @@ Download byte data:
 ```java
 GdxFIRStorage.instance().download("/file.data", Long.MAX_VALUE, new DownloadCallback<byte[]>() {
   @Override
-  public void onSuccess(byte[] result)
-  {
+  public void onSuccess(byte[] result) {
     // Process just downloaded byte[] data.
   }
 
   @Override
-  public void onFail(Exception e)
-  {
+  public void onFail(Exception e) {
     e.printStackTrace();
   }
 });
@@ -156,8 +146,7 @@ Download texture:
 ```java
 GdxFIRStorage.instance().downloadImage("/img.png", new DownloadCallback<TextureRegion>() {
     @Override
-    public void onSuccess(TextureRegion region)
-    {
+    public void onSuccess(TextureRegion region) {
         // Do something with region.
         // ....
         // Remember to dispose texture when you done! (now or later)
@@ -165,8 +154,7 @@ GdxFIRStorage.instance().downloadImage("/img.png", new DownloadCallback<TextureR
     }
 
      @Override
-     public void onFail(Exception e)
-     {
+     public void onFail(Exception e) {
        e.printStackTrace();
      }
 });
@@ -207,13 +195,11 @@ GdxFIRDatabase.instance().inReference("users/"+userId)
   
     @MapConversion(User.class)
     @Override
-    public void onChange(User user)
-    {
+    public void onChange(User user) {
     }
             
     @Override
-    public void onCanceled(Exception e)
-    {
+    public void onCanceled(Exception e) {
     
     }
 });
@@ -228,14 +214,12 @@ GdxFIRDatabase.instance().inReference("users")
   
   @MapConversion(User.class)
   @Override
-  public void onData(List<User> list)
-  {
+  public void onData(List<User> list) {
     // Do something with list..
   }
   
   @Override
-  public void onError(Exception e)
-  {
+  public void onError(Exception e) {
     // Handle failure
   }
 });
