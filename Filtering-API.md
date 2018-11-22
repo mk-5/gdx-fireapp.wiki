@@ -1,8 +1,4 @@
 
-***Note: filtering does not work at GWT yet. It will be covered in next release***.
-
-
-
 Data filtering can be achieved by following methods:
 
 - GdxFIRDatabase#orderBy
