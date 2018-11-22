@@ -123,6 +123,9 @@ user.updatePassword(new char[] {'n', 'e', 'w', 'p', 'a', 's', 's'}, null);
 // Delete 
 user.delete(null);
 
+// Reload 
+user.reload(null);
+
 // Send password reset email
 GdxFIRAuth.instance().sendPasswordResetEmail("bob@com.pl", null);
 
