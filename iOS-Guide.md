@@ -30,7 +30,6 @@ target 'ios-moe' do
   pod 'Firebase/Core', '5.2.0'
   pod 'Firebase/Storage', '5.2.0'
   pod 'Firebase/Database', '5.2.0'
-  pod 'Firebase/Crash', '5.2.0'
   pod 'Firebase/Auth', '5.2.0'
   pod 'Firebase/Messaging', '5.2.0'
   pod 'GoogleSignIn', '4.1.2'
