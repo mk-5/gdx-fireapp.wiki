@@ -7,7 +7,8 @@ In short:
 - Add google maven repository: 
   ````groovy
   repositories {
-    maven { url 'https://maven.google.com' } // or just google() - it's depends on your build tools version
+    maven { url 'https://maven.google.com' } 
+    // or just google() - it's depends on your build tools version
   }
   ````
 
