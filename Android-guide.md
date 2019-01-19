@@ -23,6 +23,7 @@ In short:
   dependencies{
     // your other dependencies..
     compile "pl.mk5.gdx-fireapp:gdx-fireapp-android:1.9.+"
+
     compile 'com.google.firebase:firebase-core:16.0.0'
     compile 'com.google.firebase:firebase-storage:16.0.1'
     compile 'com.google.firebase:firebase-auth:16.0.1'
