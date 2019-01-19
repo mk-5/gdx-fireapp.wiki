@@ -18,7 +18,7 @@ In short:
   buildscript{
     // ...
     dependencies {
-       classpath 'com.google.gms:google-services:3.2.0'
+       classpath 'com.google.gms:google-services:4.2.0'
     }
   }
   ````
