@@ -4,14 +4,6 @@ Complete guide is here: [https://firebase.google.com/docs/android/setup](https:/
 
 In short:
 
-- Add google maven repository: 
-  ````groovy
-  repositories {
-    maven { url 'https://maven.google.com' } 
-    // or just google() - it's depends on your build tools version
-  }
-  ````
-
 - Add the google-services classpath to the `buildscript`: 
 
   ````groovy
@@ -47,7 +39,7 @@ In short:
   ````groovy
   repositories {
      maven { url 'https://maven.google.com' }
-     // or google() depends of your gradle version.
+     // or google() depends of your build tools version.
   }
   ````
 
