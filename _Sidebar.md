@@ -14,4 +14,5 @@
    * [[Mock other platforms]]
    * [[Debug]]
  * **Usage 2.x**
-   * ***soon***
+   * _Good bay callback hell_
+   * **soon**
