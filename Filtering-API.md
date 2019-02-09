@@ -82,3 +82,16 @@ GdxFIRDatabase.instance().inReference("/items")
         // ...
     });
 ````
+
+
+
+Get the items for the given field
+
+````java
+GdxFIRDatabase.instance().inReference("/employee")
+    .filter(FilterType.EQUAL_TO, "5000")
+    .orderBy(OrderByMode.ORDER_BY_CHILD, "salary")
+    .readValue(List.class, new DataCallback<List<Employee>>(){
+        // ...
+    });
+````
