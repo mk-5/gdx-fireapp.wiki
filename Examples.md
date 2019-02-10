@@ -183,7 +183,8 @@ public class User{
 Put into database:
 
 ```java
-GdxFIRDatabase.instance().inReference("users/"+userId)
+GdxFIRDatabase.instance().inReference("users)
+.push()
 .setValue(new User("Bob", "bob@bob.com"));
 ```
 
