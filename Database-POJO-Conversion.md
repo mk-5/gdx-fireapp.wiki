@@ -29,7 +29,7 @@ GdxFIRDatabase.instance().inReference("users")
 });
 ````
 
-If @MapConversion is using with List, API go through all retrieved list objects and if the value is instance of Map will be converted, otherwise will be droped from the list and api will log appropiate info.
+If @MapConversion is using with List, API go through all retrieved list objects and if the value is instance of Map it will be converted, otherwise will be droped from the list and api will log appropiate info.
 
 @MapConversion should be used also for GdxFIRDatabase#onDataChange and GdxFIRDatabase#transactional callbacks.
 
