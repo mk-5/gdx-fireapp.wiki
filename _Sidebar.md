@@ -13,6 +13,7 @@
    * [[Mock other platforms]]
    * [[Debug]]
    * [[Database POJO Conversion]]
+   * [[Examples]]
    * **soon**
  * **Usage 1.x**
-   * [[Examples]]
+   * [[Examples-v1]]
