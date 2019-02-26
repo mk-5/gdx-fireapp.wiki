@@ -10,10 +10,10 @@
    * [[Examples]]
    * [[Database POJO Conversion]]
    * [[Google Sign in]]
-   * [[Mock other platforms]]
-   * [[Debug]]
  * **Usage 2.x**
    * _Good bay callback hell_
    * [[Promises]]
    * [[Filtering API]]
+   * [[Mock other platforms]]
+   * [[Debug]]
    * **soon**
