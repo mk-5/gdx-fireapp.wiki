@@ -12,7 +12,7 @@
    * [[Google Sign in]]
    * [[Mock other platforms]]
    * [[Debug]]
+   * [[Database POJO Conversion]]
    * **soon**
  * **Usage 1.x**
    * [[Examples]]
-   * [[Database POJO Conversion]]
