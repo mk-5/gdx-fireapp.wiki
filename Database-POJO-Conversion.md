@@ -6,39 +6,47 @@ Firebase database keeps data structured as JSON, so values are covered by follow
 - Map<String, Object>
 - List<Object>
 
-so every POJO in fact are stored in database structure as Map.
+so every POJO, in fact, are stored in database structure as Map.
 
-When you want to retrieve POJO from database the API can do conversion from Map to POJO for you. To do that you need to specify what type do you expect. You can do it by **@MapConversion** annotation. Please take a look to the following example:
+When you want to retrieve POJO from the database the API can do the conversion from Map to POJO for you. To do that you need to specify what type do you expect. You can do it by **@MapConversion** annotation.   
+
+Lets go to the examples:
 
 ````java
-GdxFIRDatabase.instance().inReference("users")
-.readValue(List.class, new DataCallback<List<User>>(){
-  
-  @MapConversion(User.class)
-  @Override
-  public void onData(List<User> list)
-  {
-    // Do something with list..
-  }
-  
-  @Override
-  public void onError(Exception e)
-  {
-    // Handle failure
-  }
+GdxFIRDatabase.inst().inReference("users")
+.readValue(List.class)
+.then(new Consumer<List>() {
+    @Override
+    public void accept(List list) {
+        for(Object o : list){
+            // Each 'o' is instance of **Map** here
+        }
+    }
 });
 ````
 
-If @MapConversion is using with List, API go through all retrieved list objects and if the value is instance of Map it will be converted, otherwise will be droped from the list and api will log appropiate info.
+````java
+GdxFIRDatabase.inst().inReference("users")
+.readValue(List.class)
+.then(new Consumer<List<User>>() {
+    @Override
+    @MapConversion(User.class)
+    public void accept(List<User> list) {
+        for(User u : list){
+           // API has converted each map to the a User instance
+        }
+    }
+});
+````
 
-@MapConversion should be used also for GdxFIRDatabase#onDataChange and GdxFIRDatabase#transactional callbacks.
+**@MapConversion** should be used only with the _List.class_ as a wanted data type. API will go through all retrieved list objects and if the value is an instance of Map it will be converted to the type specified inside **@MapConversion** as an argument - otherwise object will be dropped from the list and api will log appropriate information.  
 
 ### Customization
 
 You can provide own map conversion flow by setting the MapConverter instance to GdxFIRDatabase, lets take a look:
 
 ````java
-GdxFIRDatabase.instance().setMapConverter(new FirebaseMapConverter() {
+GdxFIRDatabase.inst().setMapConverter(new FirebaseMapConverter() {
 
   @Override
   public <T> T convert(Map<String, Object> map, Class<T> wantedType)
@@ -46,7 +54,7 @@ GdxFIRDatabase.instance().setMapConverter(new FirebaseMapConverter() {
     return null;
   }
 
-  // Should be inversion of convert (needed only by GWT platform)
+  // Inversion of convert (needed only by GWT platform)
   @Override
   public Map<String, Object> unConvert(Object object)
   {
