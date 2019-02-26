@@ -17,4 +17,4 @@
    * [[Examples]]
    * **soon**
  * **Usage 1.x**
-   * [[Examples-v1]]
+   * [[Examples v1]]
