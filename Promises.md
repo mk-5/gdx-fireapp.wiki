@@ -58,9 +58,17 @@ GdxFIRAuth.inst()
     });
 ````
 Each 'next' promise execution will wait for the completion of the previous one.  
-You can create promises chain also like that:
+You can create promises chain like that also:
 ````java
-
+GdxFIRDatabase.promise()
+    .then(GdxFIRDatabase.inst().inReference("/test1").setValue("1111"))
+    .then(GdxFIRDatabase.inst().inReference("/test2").setValue("2222"))
+    .then(GdxFIRDatabase.inst().inReference("/test3").setValue("3333"))
+    .then(new Consumer<Void>(){
+        @Override
+        public void accept(Void v){
+        }
+    });
 ````
 ### after(Promise)
 The second way to chain promises is `after` method. It means all previous promises will start execution only when promise given as **after** argument will be done.  
