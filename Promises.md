@@ -58,10 +58,14 @@ GdxFIRAuth.inst()
     });
 ````
 Each 'next' promise execution will wait for the completion of the previous one.  
-### after(Promise)
-The second way to chain promises  is `after` method. It means all previous promises will start execution only when promise given as **after** argument will be done.  
-Let's go to the example:
+You can create promises chain also like that:
+````java
+
 ````
+### after(Promise)
+The second way to chain promises is `after` method. It means all previous promises will start execution only when promise given as **after** argument will be done.  
+Let's go to the example:
+````java
 GdxFIRStorage.inst()
    .downloadImage("/xxx.jpg")
    .after(GdxFIRAuth.inst().singInAnonymously())
@@ -72,4 +76,19 @@ GdxFIRStorage.inst()
        }
    });
 ````
-## Promises chain subscribing
+**_Note_** -  you are able to use only one _after_ call for chain otherwise IllegalStateException will be thrown. 
+
+## Promises subscribing
+By default, gdx-fireapp subscribe each firebase action automatically but you can change that by:
+````
+GdxFIRApp.setAutoSubscribePromises(false);
+````
+After that, you need to subscribe firebase actions manually by **subscribe()** or *subscribe(Consumer)* method.
+Look at the example:  
+````
+ GdxFIRStorage.inst()
+              .upload(FILE_PATH, FILE_VALUE.getBytes())
+              .subscribe(new Consumer()...);
+````
+
+
