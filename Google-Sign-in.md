@@ -29,26 +29,13 @@ GdxFIRAuthHtml.setGoogleAuthViaRedirect(true);
 
 ## Examples
 ````
-GdxFIRAuth.instance().google().signIn(new AuthCallback() {
-  @Override
-  public void onSuccess(GdxFirebaseUser user) {
-    // Do something
-  }
-
-  @Override
-  public void onFail(Exception e) {
-  }
+GdxFIRAuth.inst().google().signIn().then(new Consumer() {
+    @Override
+    public void accept(GdxFirebaseUser gdxFirebaseUser) {
+        
+    }
 });
 ````
 ````
-GdxFIRAuth.instance().google().signOut(new SignOutCallback() {
-  @Override
-   public void onSuccess() {
-    // Do something
-  }
-
-  @Override
-  public void onFail(Exception e) {
-  }
-});
+GdxFIRAuth.inst().google().signOut();
 ````
