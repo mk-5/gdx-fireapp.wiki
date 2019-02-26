@@ -15,4 +15,5 @@
    * [[Debug]]
  * **Usage 2.x**
    * _Good bay callback hell_
+   * [[Promises]]
    * **soon**
