@@ -1,5 +1,5 @@
 
-Data filtering can be achieved by following methods:
+Data filtering can be achieved by the following methods:
 
 - GdxFIRDatabase#orderBy
 - GdxFIRDatabase#filter
@@ -8,7 +8,7 @@ Data filtering can be achieved by following methods:
 
 ### Order by
 
-You have following order-by modes to work with:
+You have the following order-by modes to work with:
 
 - OrderByMode.**ORDER_BY_CHILD**
 - OrderByMode.**ORDER_BY_KEY**
@@ -38,8 +38,8 @@ These types are equivalents of firebase limiting/filtering methods. In contrast 
 
 #### Limitation
 
-- A filter method second argument should be one of the following types: **String**, **Double**, **Boolean** otherwise exception will be thrown.
-- You can use filtering API only when you try to fetch List otherwise the exception will be thrown.
+- A filter method second argument should be one of the following types: **String**, **Double**, **Boolean** otherwise an exception will be thrown.
+- You can use filtering API only when you try to fetch List otherwise an exception will be thrown.
 - Remember that you have to use only one order by clause for one query.
 
 
@@ -50,11 +50,10 @@ These types are equivalents of firebase limiting/filtering methods. In contrast 
 Limiting items
 
 ````java
-GdxFIRDatabase.instance().inReference("/items")
+GdxFIRDatabase.inst().inReference("/items")
     .filter(FilterType.LIMIT_FIRST, 2)
-    .readValue(List.class, new DataCallback<List<Item>>(){
-        //...
-    });
+    .readValue(List.class)
+    .then(new Consumer...);
 ````
 
 
@@ -62,13 +61,12 @@ GdxFIRDatabase.instance().inReference("/items")
 Get docs which have key between 2 and 3
 
 ````java
-GdxFIRDatabase.instance().inReference("/items")
+GdxFIRDatabase.inst().inReference("/items")
     .orderBy(OrderByMode.ORDER_BY_KEY, null)
     .filter(FilterType.START_AT, "2")
     .filter(FilterType.END_AT, "3")
-    .readValue(List.class, new DataCallback<List<Item>>(){
-        // ...
-    });
+    .readValue(List.class)
+    .then(new Consumer...);
 ````
 
 
@@ -76,11 +74,10 @@ GdxFIRDatabase.instance().inReference("/items")
 Ordering by POJO field
 
 ````java
-GdxFIRDatabase.instance().inReference("/items")
+GdxFIRDatabase.inst().inReference("/items")
     .orderBy(OrderByMode.ORDER_BY_CHILD, "some_field")
-    .onDataChange(List.class, new DataChangeListener<List<Item>>(){
-        // ...
-    });
+    .onDataChange(List.class)
+    .then(new Consumer...);
 ````
 
 
@@ -88,10 +85,16 @@ GdxFIRDatabase.instance().inReference("/items")
 Get the items for the given field
 
 ````java
-GdxFIRDatabase.instance().inReference("/employee")
+GdxFIRDatabase.inst().inReference("/employee")
     .filter(FilterType.EQUAL_TO, "5000")
     .orderBy(OrderByMode.ORDER_BY_CHILD, "salary")
-    .readValue(List.class, new DataCallback<List<Employee>>(){
-        // ...
+    .readValue(List.class)
+    .then(new Consumer<List<Employee>>() {
+        @Override
+        @MapConversion(Employee.class)
+        public void accept(List<Employee> list) {
+            for (Employee e : list) {
+                // Do something
+            }
     });
 ````
