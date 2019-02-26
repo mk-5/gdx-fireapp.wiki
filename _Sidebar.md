@@ -6,7 +6,7 @@
    * [[Crashlytics]]
    * [[Proguard required rules]]
    * [[Maven]]
-   * [[Migration-to-version-2.x]]
+   * [[Migration to version 2.x]]
  * **Usage 2.x**
    * [[Promises]]
    * [[Filtering API]]
