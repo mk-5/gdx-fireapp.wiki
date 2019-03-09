@@ -15,6 +15,5 @@
    * [[Debug]]
    * [[Database POJO Conversion]]
    * [[Examples]]
-   * **soon**
  * **Usage 1.x**
    * [[Examples v1]]
