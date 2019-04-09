@@ -147,21 +147,21 @@ Put into database:
 
 ```java
 GdxFIRDatabase.inst()
-.inReference("users)
-.push()
-.setValue(new User("Bob", "bob@bob.com"));
+    .inReference("users)
+    .push()
+    .setValue(new User("Bob", "bob@bob.com"));
 ```
 
 Listen for data change:
 
 ```java
 GdxFIRDatabase.inst()
-.inReference("users/"+userId)
-.onDataChange(User.class)
-.then(new Consumer<User>() {
-  @Override
-  public void accept(User user) {
-  }
+    .inReference("users/"+userId)
+    .onDataChange(User.class)
+    .then(new Consumer<User>() {
+        @Override
+        public void accept(User user) {
+        }
 })
 ```
 
@@ -169,13 +169,13 @@ Listen for child events:
 
 ```java
 GdxFIRDatabase.inst()
-.inReference("users")
-.onChildChange(List.class, ChildEventType.ADDED, ChildEventType.REMOVED)
-.then(new Consumer<List<User>>() {
-  @Override
-  @MapConversion(User.class)
-  public void accept(List<User> user) {
-  }
+    .inReference("users")
+    .onChildChange(List.class, ChildEventType.ADDED, ChildEventType.REMOVED)
+    .then(new Consumer<List<User>>() {
+        @Override
+        @MapConversion(User.class)
+        public void accept(List<User> user) {
+        }
 })
 ```
 
@@ -183,12 +183,12 @@ Read a list:
 
 ```java
 GdxFIRDatabase.inst().inReference("users")
-.filter(FilterType.LIMIT_FIRST, 5)
-.readValue(List.class)
-.then(new Consumer<List<User>>() {
-  @Override
-  public void accept(List<User> user) {
-  }
+    .filter(FilterType.LIMIT_FIRST, 5)
+    .readValue(List.class)
+    .then(new Consumer<List<User>>() {
+        @Override
+        public void accept(List<User> user) {
+        }
 })
 ```
 
