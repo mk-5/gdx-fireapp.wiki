@@ -1,5 +1,5 @@
 
-Data filtering can be achieved by the following methods:
+The filtering may be done by the following methods:
 
 - GdxFIRDatabase#orderBy
 - GdxFIRDatabase#filter
@@ -32,14 +32,14 @@ You have following filter types to work with:
 
 
 
-These types are equivalents of firebase limiting/filtering methods. In contrast to the order-by, you can combine multiple filters with one query. The types: **START_AT**, **END_AT**, and **EQUAL_TO** are dependent on current order-by mode. You can read more about it in firebase sdk docs or take a look at following examples.
+These types are equivalents of firebase limiting/filtering methods. In contrast to the order-by, you can combine multiple filters with one query. The types: **START_AT**, **END_AT**, and **EQUAL_TO** are dependent on current order-by mode. You can read more about it in firebase SDK docs or take a look at the following examples.
 
 
 
 #### Limitation
 
-- A filter method second argument should be one of the following types: **String**, **Double**, **Boolean** otherwise an exception will be thrown.
-- You can use filtering API only when you try to fetch List otherwise an exception will be thrown.
+- A filter method second argument should be one of the following types: **String**, **Double**, **Boolean** otherwise the API throws an exception.
+- You can use filtering API only when you try to fetch List or Map otherwise the API throws an exception.
 - Remember that you have to use only one order by clause for one query.
 
 
@@ -82,7 +82,7 @@ GdxFIRDatabase.inst().inReference("/items")
 
 
 
-Get the items for the given field
+Get the items for the given field.
 
 ````java
 GdxFIRDatabase.inst().inReference("/employee")
