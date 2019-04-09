@@ -1,8 +1,3 @@
-Here you can find some examples of using gdx-fireapp API.
-
-
-
-## Analytics
 
 Log button tap event
 
@@ -23,7 +18,7 @@ Sign-in anonymously
 GdxFIRAuth.inst().signInAnonymously().then(new Consumer<GdxFirebaseUser>() {
   @Override
   public void accept(GdxFirebaseUser user) {
-    // Deal with the current user.
+    // Do something with the current user.
     String userDisplayName = user.getUserInfo().getDisplayName();
   }
 }).fail(new BiConsumer<String, Throwable>() {
@@ -66,7 +61,7 @@ GdxFirebaseUser user = GdxFIRAuth.instance().getCurrentUser();
 user.updateEmail("new-email@com").then(new Consumer<GdxFirebaseUser>() {
   @Override
   public void accept(GdxFirebaseUser user) {
-    // Deal with the current user.
+    // Do something with the current user.
     String userDisplayName = user.getUserInfo().getDisplayName();
   }
 })
@@ -128,7 +123,7 @@ GdxFIRStorage.inst()
 })
 ```
 
-If your storage requires authorization do not forget about it, more info [here](https://firebase.google.com/docs/storage/security/). 
+If your storage requires authorisation do not forget about it, more info [here](https://firebase.google.com/docs/storage/security/). 
 
 
 
@@ -166,6 +161,20 @@ GdxFIRDatabase.inst()
 .then(new Consumer<User>() {
   @Override
   public void accept(User user) {
+  }
+})
+```
+
+Listen for child events:
+
+```java
+GdxFIRDatabase.inst()
+.inReference("users")
+.onChildChange(List.class, ChildEventType.ADDED, ChildEventType.REMOVED)
+.then(new Consumer<List<User>>() {
+  @Override
+  @MapConversion(User.class)
+  public void accept(List<User> user) {
   }
 })
 ```
