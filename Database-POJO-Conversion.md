@@ -6,9 +6,9 @@ Firebase database keeps data structured as JSON, so values are covered by follow
 - Map<String, Object>
 - List<Object>
 
-so every POJO, in fact, are stored in database structure as Map.
+so every POJO are stored in database structure as Map.
 
-When you want to retrieve POJO from the database the API can do the conversion from Map to POJO for you. To do that you need to specify what type do you expect. You can do it by **@MapConversion** annotation.   
+When you want to retrieve POJO from the database, the API can do the conversion from Map to POJO for you. To do that you need to specify what type do you expect. You can do it by **@MapConversion** annotation.   
 
 Lets go to the examples:
 
@@ -39,7 +39,7 @@ GdxFIRDatabase.inst().inReference("users")
 });
 ````
 
-**@MapConversion** should be used only with the _List.class_ as a wanted data type. API will go through all retrieved list objects and if the value is an instance of Map it will be converted to the type specified inside **@MapConversion** as an argument - otherwise object will be dropped from the list and api will log appropriate information.  
+**@MapConversion** should be used only with the _List.class_  as a `wanted data type`. API goes through all retrieved list objects, and if the value is an instance of Map API converts it to the type specified inside **@MapConversion** as an argument - otherwise, API drops the object from the list and API logs appropriate information.  
 
 ### Customization
 
