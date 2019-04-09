@@ -1,7 +1,7 @@
 Gdx-fireapp since version 2.0 has introduced promises API.  
   
 The main benefit of that is: to avoid callback hell. The second one is chaining stack.  
-The gdx-fireapp promises have an advantage of promises in the normal meaning like javascript promises but with some additional features like chaining. 
+The gdx-fireapp promises have an advantage of promises in the usual meaning like javascript promises but with some additional features like chaining. 
 
 # Methods overview
 The entry point of our Promises API is ... the `Promise` interface.
@@ -30,7 +30,7 @@ promise.fail(new BiConsumer<String, Throwable>(){
      }
 });
 ````
-In the default behavior when some error is caused - exception will be thrown. To change that behavior you have two options.
+In the default behaviour when some error is caused - API throws an exception. To change that behaviour you have two options.
 1. Catch failure by `promise.fail(...)` 
 2. Disable exception re-throw by `promise.silentFail()`
 
@@ -44,7 +44,7 @@ promise.cancel();
 ```` 
 
 # Promise chaining
-The best feature in gdx-fireapp promises api is chaining. Promises chaining means you are able to chain your firebase actions. You have following methods to do that: **_then(Promise)_**, **_after(Promise)_**
+The best feature in gdx-fireapp promises API is chaining. Promises chaining means you can chain your firebase actions. You have following methods to do that: **_then(Promise)_**, **_after(Promise)_**
 ### then(Promise)
 Let's go to the example:
 ````java
@@ -87,7 +87,7 @@ GdxFIRStorage.inst()
 **_Note_** -  you are able to use only one _after_ call for chain otherwise IllegalStateException will be thrown. 
 
 ## Promises subscribing
-By default, gdx-fireapp subscribe each firebase action automatically but you can change that by:
+By default, gdx-fireapp subscribes each firebase action automatically, but you can change that by:
 ````
 GdxFIRApp.setAutoSubscribePromises(false);
 ````
