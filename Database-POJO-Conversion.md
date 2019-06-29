@@ -6,7 +6,7 @@ Firebase database keeps data structured as JSON, so values are covered by follow
 - Map<String, Object>
 - List<Object>
 
-so every POJO are stored in database structure as Map.
+Every POJO are stored in database structure as Map.
 
 When you want to retrieve POJO from the database, the API can do the conversion from Map to POJO for you. To do that you need to specify what type do you expect. You can do it by **@MapConversion** annotation.   
 
