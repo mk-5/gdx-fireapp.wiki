@@ -1,5 +1,5 @@
 ```java
-class Example {
+class AnonymousAuthenticationExample {
 
     void action() {
         // Remember to call GdxFIRApp.inst().configure(); first
