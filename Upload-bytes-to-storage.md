@@ -1,6 +1,5 @@
+```java
 class UploadBytesExample {
-
-    private TextureRegion img;
 
     @Override
     void action() {
@@ -16,3 +15,4 @@ class UploadBytesExample {
     }
 
 }
+```
