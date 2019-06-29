@@ -6,9 +6,7 @@ Firebase database keeps data structured as JSON, so values are covered by follow
 - Map<String, Object>
 - List<Object>
 
-Every POJO are stored in database structure as Map.
-
-When you want to retrieve POJO from the database, the API can do the conversion from Map to POJO for you. To do that you need to specify what type do you expect. You can do it by **@MapConversion** annotation.   
+Every POJO are stored in database structure as Map, so API needs to convert that map to object representation somehow. The API already knows what type do you want because of given "wanted type" argument, however, there is one case when that is not enough - List. You can't pass list type `List.class` and it's generic type once. To tell API what type do you want by  **@MapConversion** annotation.  
 
 Lets go to the examples:
 
