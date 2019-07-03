@@ -36,5 +36,6 @@
        * [[Database child event]]
        * [[Database transaction]]
        * [[General examples]]
+   * [[Kotlin]]
  * **Usage 1.x**
    * [[Examples v1]]
