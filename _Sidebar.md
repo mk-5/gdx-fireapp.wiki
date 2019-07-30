@@ -39,4 +39,3 @@
    * [[Kotlin]]
  * **Usage 1.x**
    * [[Examples v1]]
- * [[Donate]]
