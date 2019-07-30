@@ -1,0 +1,1 @@
+[ ![Donate](https://www.paypalobjects.com/en_US/PL/i/btn/btn_donateCC_LG.gif) ](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=CUUKJD6CXN7JG&currency_code=PLN&source=url)
