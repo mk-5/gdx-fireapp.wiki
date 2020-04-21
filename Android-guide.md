@@ -20,16 +20,15 @@ In short:
   ```groovy
   // dependencies 
   dependencies{
-    // your other dependencies..
-    compile "pl.mk5.gdx-fireapp:gdx-fireapp-android:1.9.3"
+    implementation "pl.mk5.gdx-fireapp:gdx-fireapp-android:$gdxFireappVersion" // the version you are using
 
-    compile 'com.google.firebase:firebase-core:16.0.0'
-    compile 'com.google.firebase:firebase-storage:16.0.1'
-    compile 'com.google.firebase:firebase-auth:16.0.1'
-    compile 'com.google.firebase:firebase-database:16.0.1'
+    implementation 'com.google.firebase:firebase-core:16.0.0'
+    implementation  'com.google.firebase:firebase-storage:16.0.1'
+    implementation 'com.google.firebase:firebase-auth:16.0.1'
+    implementation 'com.google.firebase:firebase-database:16.0.1'
 
     // Add this if you need google authorization
-    compile 'com.google.android.gms:play-services-auth:16.0.0'
+    implementation 'com.google.android.gms:play-services-auth:16.0.0'
   }
 
   // put following line at bottom of the file
