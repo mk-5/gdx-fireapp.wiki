@@ -10,7 +10,7 @@ In short:
   buildscript{
     // ...
     dependencies {
-       classpath 'com.google.gms:google-services:4.0.1'
+       classpath 'com.google.gms:google-services:4.3.4'
     }
   }
   ````
@@ -22,13 +22,16 @@ In short:
   dependencies{
     implementation "pl.mk5.gdx-fireapp:gdx-fireapp-android:$gdxFireappVersion" // the version you are using
 
-    implementation 'com.google.firebase:firebase-core:16.0.0'
-    implementation  'com.google.firebase:firebase-storage:16.0.1'
-    implementation 'com.google.firebase:firebase-auth:16.0.1'
-    implementation 'com.google.firebase:firebase-database:16.0.1'
+    implementation platform("com.google.firebase:firebase-bom:25.12.0")
+    implementation 'com.google.firebase:firebase-core'
+    implementation 'com.google.firebase:firebase-storage'
+    implementation 'com.google.firebase:firebase-auth'
+    implementation 'com.google.firebase:firebase-database'
+    implementation 'com.google.firebase:firebase-crashlytics'
+    implementation 'com.google.firebase:firebase-analytics'
 
     // Add this if you need google authorization
-    implementation 'com.google.android.gms:play-services-auth:16.0.0'
+    implementation 'com.google.android.gms:play-services-auth:18.1.0'
   }
 
   // put following line at bottom of the file
