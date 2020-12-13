@@ -5,7 +5,7 @@ Google authorization has few additional steps to done.
 `compile 'com.google.android.gms:play-services-auth:16.0.0'`
 2. Add your sha1 fingerprint to firebase console. `./gradlew signingReport` will show you your current fingerprints. More info [here](https://stackoverflow.com/a/44506538).
 
-## iOS
+## iOS MOE - deprecated! robovm description soon
 1. Install the 'GoogleSignIn' pod:  
 `pod 'GoogleSignIn'`
 2. Add custom URL schemes to your Xcode project. 
