@@ -8,7 +8,7 @@ Download `GoogleService-Info.plist` from firebase console and add it into `ios/d
 
 ### 2. Install frameworks
 
-**2.1 Download required frameworks **
+**2.1 Download required frameworks**
 
 In order to use firebase you need to download Firebase SDK frameworks. Just download it from here: [https://firebase.google.com/download/ios](https://firebase.google.com/download/ios), and unzip.
 
