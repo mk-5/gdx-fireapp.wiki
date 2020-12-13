@@ -1,17 +1,23 @@
-RovoVM 2.3.11
-libGDX: 1.9.12
+### 1. Add ios dependencies
 
-### 1. Add firebase configuration file in to your project
+```
+dependencies { 
+    implementation "pl.mk5.gdx-fireapp:gdx-fireapp-core:$gdxFireappVersion" # this one is also important because of robovm compiling process
+    implementation "pl.mk5.gdx-fireapp:gdx-fireapp-ios:$gdxFireappVersion"
+}
+```
+
+### 2. Add firebase configuration file in to your project
 
 Download `GoogleService-Info.plist` from firebase console and add it into `ios/data` folder.
 
-### 2. Install frameworks
+### 3. Install frameworks
 
-**2.1 Download required frameworks**
+**3.1 Download required frameworks**
 
 In order to use firebase you need to download Firebase SDK frameworks. Just download it from here: [https://firebase.google.com/download/ios](https://firebase.google.com/download/ios), and unzip it somewhere.
 
-**2.2 Unzip&copy frameworks into a project**
+**3.2 Unzip&copy frameworks into a project**
 
 Just copy&paste all frameworks you want to use into `ios/libs` folder. The target structure should like something like: 
 
@@ -23,7 +29,7 @@ libs ->
    ...
 ```
 
-**2.3 Add frameworks to `robovm.xml`**
+**3.3 Add frameworks to `robovm.xml`**
 
 The full list looks like this:
 
@@ -63,4 +69,4 @@ The full list looks like this:
 ```
 
 
-### 3. [Update proguard files](https://github.com/mk-5/gdx-fireapp/wiki/Proguard-required-rules) and all is done!
+### 4. [Update proguard files](https://github.com/mk-5/gdx-fireapp/wiki/Proguard-required-rules) and all is done!
