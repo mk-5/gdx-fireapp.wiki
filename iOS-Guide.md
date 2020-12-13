@@ -1,6 +1,5 @@
-iOS platform is more challenging than Android, please read the all **4 steps** of following guide. 
-
 RovoVM 2.3.11
+libGDX: 1.9.12
 
 ### 1. Add firebase configuration file in to your project
 
@@ -64,4 +63,4 @@ The full list looks like this:
 ```
 
 
-### 4. [Update proguard files](https://github.com/mk-5/gdx-fireapp/wiki/Proguard-required-rules) and all is done!
+### 3. [Update proguard files](https://github.com/mk-5/gdx-fireapp/wiki/Proguard-required-rules) and all is done!
