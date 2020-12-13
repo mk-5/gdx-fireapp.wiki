@@ -7,7 +7,7 @@
    * [[Proguard required rules]]
    * [[Maven]]
    * [[Migration to version 2.x]]
- * **Usage 2.x**
+ * **Usage 2.x/3.x**
    * [[Promises]]
    * [[Filtering API]]
    * [[Google Sign in]]
