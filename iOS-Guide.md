@@ -1,1 +1,55 @@
-...
+iOS platform is more challenging than Android, please read the all **4 steps** of following guide. 
+
+RovoVM 2.3.11
+
+### 1. Add firebase configuration file in to your project
+
+Download `GoogleService-Info.plist` from firebase console and add it into `ios/data` folder.
+
+### 2. Install frameworks
+
+**2.1 Download required frameworks **
+
+In order to use firebase you need to download Firebase SDK frameworks. Just download it from here: [https://firebase.google.com/download/ios](https://firebase.google.com/download/ios), and unzip.
+
+**2.2 Add frameworks to `robovm.xml`**
+
+Just copy&paste all frameworks you want to use into `ios/libs` folder. The full list looks like this:
+
+```
+  <frameworkPaths>
+    <path>libs</path>  <!-- path where FirebaseXXX.framework is located -->
+  </frameworkPaths>
+  <frameworks>
+    <framework>UIKit</framework>
+    <framework>OpenGLES</framework>
+    <framework>QuartzCore</framework>
+    <framework>CoreGraphics</framework>
+    <framework>OpenAL</framework>
+    <framework>AudioToolbox</framework>
+    <framework>AVFoundation</framework>
+    <framework>LocalAuthentication</framework>
+
+    <framework>AppAuth</framework>
+    <framework>FirebaseAnalytics</framework>
+    <framework>FirebaseAuth</framework>
+    <framework>FirebaseCore</framework>
+    <framework>FirebaseCoreDiagnostics</framework>
+    <framework>FirebaseCrashlytics</framework>
+    <framework>FirebaseDatabase</framework>
+    <framework>FirebaseStorage</framework>
+    <framework>FirebaseInstallations</framework>
+    <framework>GoogleAppMeasurement</framework>
+    <framework>GoogleDataTransport</framework>
+    <framework>GTMAppAuth</framework>
+    <framework>GTMSessionFetcher</framework>
+    <framework>GoogleUtilities</framework>
+    <framework>GoogleSignIn</framework>
+    <framework>leveldb-library</framework>
+    <framework>nanopb</framework>
+    <framework>PromisesObjC</framework>
+  </frameworks>
+```
+
+
+### 4. [Update proguard files](https://github.com/mk-5/gdx-fireapp/wiki/Proguard-required-rules) and all is done!
