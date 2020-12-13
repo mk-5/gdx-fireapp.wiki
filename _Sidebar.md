@@ -2,7 +2,7 @@
  * **Getting started**
    * [[Android guide]]
    * [[iOS Guide]]
-   * [[iOS MOE Guide]]
+   * [[iOS MOE Guide \[deprecated\]]]
    * [[GWT Guide]]
    * [[Crashlytics]]
    * [[Proguard required rules]]
