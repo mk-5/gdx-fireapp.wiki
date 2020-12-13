@@ -10,11 +10,23 @@ Download `GoogleService-Info.plist` from firebase console and add it into `ios/d
 
 **2.1 Download required frameworks**
 
-In order to use firebase you need to download Firebase SDK frameworks. Just download it from here: [https://firebase.google.com/download/ios](https://firebase.google.com/download/ios), and unzip.
+In order to use firebase you need to download Firebase SDK frameworks. Just download it from here: [https://firebase.google.com/download/ios](https://firebase.google.com/download/ios), and unzip it somewhere.
 
-**2.2 Add frameworks to `robovm.xml`**
+**2.2 Unzip&copy frameworks into a project**
 
-Just copy&paste all frameworks you want to use into `ios/libs` folder. The full list looks like this:
+Just copy&paste all frameworks you want to use into `ios/libs` folder. The target structure should like something like: 
+
+```
+libs -> 
+   AppAuth.framework
+   FirebaseAuth.framework
+   FirebaseCore.framework 
+   ...
+```
+
+**2.3 Add frameworks to `robovm.xml`**
+
+The full list looks like this:
 
 ```
   <frameworkPaths>
