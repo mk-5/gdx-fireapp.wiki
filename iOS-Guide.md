@@ -69,4 +69,3 @@ The full list looks like this:
 ```
 
 
-### 4. [Update proguard files](https://github.com/mk-5/gdx-fireapp/wiki/Proguard-required-rules) and all is done!
