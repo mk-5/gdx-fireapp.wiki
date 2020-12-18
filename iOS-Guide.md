@@ -68,4 +68,8 @@ The full list looks like this:
   </frameworks>
 ```
 
+### 4. Initialize firebase 
 
+```
+GdxFIRApp.inst().configure()
+```
