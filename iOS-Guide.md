@@ -29,14 +29,17 @@ libs ->
    ...
 ```
 
-**3.3 Add frameworks to `robovm.xml`**
+**3.3 Modify `robovm.xml`**
 
-The full list looks like this:
+You have to add frameworks, and force link gdx-fireapp.
 
 ```
   <frameworkPaths>
     <path>libs</path>  <!-- path where FirebaseXXX.framework is located -->
   </frameworkPaths>
+  <forceLinkClasses>
+    <pattern>pl.mk5.gdx.fireapp.ios.**</pattern>
+  </forceLinkClasses>
   <frameworks>
     <framework>UIKit</framework>
     <framework>OpenGLES</framework>
