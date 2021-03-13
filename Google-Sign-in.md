@@ -5,13 +5,23 @@ Google authorization has few additional steps to done.
 `compile 'com.google.android.gms:play-services-auth:16.0.0'`
 2. Add your sha1 fingerprint to firebase console. `./gradlew signingReport` will show you your current fingerprints. More info [here](https://stackoverflow.com/a/44506538).
 
-## iOS MOE - deprecated! robovm description soon
-1. Install the 'GoogleSignIn' pod:  
-`pod 'GoogleSignIn'`
-2. Add custom URL schemes to your Xcode project. 
-- Open your project configuration: double-click the project name in the left tree view. Select your app from the TARGETS section, then select the Info tab, and expand the URL Types section.
-- Click the + button, and add a URL scheme for your reversed client ID. To find this value, open the GoogleService-Info.plist configuration file, and look for the REVERSED_CLIENT_ID key. Copy the value of that key, and paste it into the URL Schemes box on the configuration page. Leave the other fields blank.   
-  
+## RoboVM
+1. Add Firebase Google Auth frameworks
+2. Add custom URL schemes into your `Info.plist.xml`
+```
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>{YOUR_REVERSE_CLIENT_ID_FROM_GOOGLE_SERVICE_PLIST}</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>{YOUR_REVERSE_CLIENT_ID_FROM_GOOGLE_SERVICE_PLIST}</string>
+            </array>
+        </dict>
+    </array>
+```
+
 The original tutorial for that is here: [https://firebase.google.com/docs/auth/ios/google-signin](https://firebase.google.com/docs/auth/ios/google-signin) (pt 2.1)
 
 ## GWT
