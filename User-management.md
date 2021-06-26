@@ -12,7 +12,7 @@ class CreateUserExample {
 class UserConsumer implements Consumer<GdxFirebaseUser> {
 
     @Override
-    public void accept(GdxFirebaseUser u) {
+    public void accept(GdxFirebaseUser user) {
         // Update an user email
         gdxFirebaseUser.updateEmail("bob@example.com")
         .then(user.reload())
