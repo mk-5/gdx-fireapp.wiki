@@ -36,6 +36,7 @@
        * [[Database read objects list]]
        * [[Database child event]]
        * [[Database transaction]]
+       * [[Database sharding]]
        * [[General examples]]
    * [[Kotlin]]
  * **Usage 1.x**
