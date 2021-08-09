@@ -4,7 +4,8 @@ Apple authorization has few additional steps to done.
 1. Not supported yet
 
 ## RoboVM
-1. Create Entitlements.plist file, and add it under `ios/data/Entitlements.plist`
+1. Add AuthenticationServices framework
+2. Create Entitlements.plist file, and add it under `ios/data/Entitlements.plist`
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -19,7 +20,7 @@ Apple authorization has few additional steps to done.
 </dict>
 </plist>
 ```
-2. Add it into your `robovm.xml`
+3. Add it into your `robovm.xml`
 ```
     <iosEntitlementsPList>data/Entitlements.plist</iosEntitlementsPList>
 ```
