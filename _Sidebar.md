@@ -12,6 +12,7 @@
    * [[Promises]]
    * [[Filtering API]]
    * [[Google Sign in]]
+   * [[Apple Sign in]]
    * [[Mock other platforms]]
    * [[Debug]]
    * [[Database POJO Conversion]]
