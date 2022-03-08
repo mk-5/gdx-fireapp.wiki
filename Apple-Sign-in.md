@@ -25,7 +25,7 @@ Apple authorization has few additional steps to done.
     <iosEntitlementsPList>data/Entitlements.plist</iosEntitlementsPList>
 ```
 
-The original tutorial for that is here: [https://firebase.google.com/docs/auth/ios/apple-signin](https://firebase.google.com/docs/auth/ios/apple-signin) 
+The original tutorial for that is here: [https://firebase.google.com/docs/auth/ios/apple](https://firebase.google.com/docs/auth/ios/apple) 
 
 ## GWT
 Not supported yet
