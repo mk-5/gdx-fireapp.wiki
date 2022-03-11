@@ -38,6 +38,7 @@
        * [[Database child event]]
        * [[Database transaction]]
        * [[Database sharding]]
+       * [[Database onDisconnect]]
        * [[General examples]]
    * [[Kotlin]]
  * **Usage 1.x**
